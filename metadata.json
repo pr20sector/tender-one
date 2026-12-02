@@ -1,0 +1,6 @@
+{
+  "name": "Tender One",
+  "description": "Tender One — сервис мониторинга и аналитики тендеров с 10 площадок Беларуси и СНГ с личными кабинетами, базой клиентов и просмотром документации.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
